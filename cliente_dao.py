@@ -143,4 +143,4 @@ if __name__ == "__main__":
     # print(actualizado)
     #id = 1
     #eliminado = cliente_dao.eliminarCliente(id)
-    p#rint(eliminado)
+    #print(eliminado)
