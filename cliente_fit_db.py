@@ -1,6 +1,6 @@
 # Defincion de la clase Cliente_fit-db
 class Cliente:
-    def __init__(self, id=None, nombre=None, apellido=None, edad=None, membresia=None):
+    def __init__(self,nombre=None, apellido=None, edad=None, membresia=None,id=None):
         self._id = id
         self._nombre = nombre
         self._apellido = apellido
